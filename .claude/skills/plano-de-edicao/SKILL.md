@@ -23,7 +23,11 @@ O objetivo é um plano claro que a pessoa aprova antes de qualquer edição. Est
    - `grafico`: números, comparações ou evolução ao longo do tempo.
    - `lista`: quando a pessoa enumera itens ("três motivos...").
    - `zoom`: ênfase, piada ou momento importante. Use pouco.
+   - `gancho`: abertura com a pergunta-tema em letreiro e imagem em preto e branco, virando para colorido quando a resposta começa (quando o ESTILO.md pedir).
+   - `identificacao`: lower third com nome e cargo do falante, logo após o gancho. Pergunte nome e cargo se não souber.
    Respeite a frequência e o estilo do ESTILO.md.
+4. **Ângulos de câmera.** Se houver `cam-a` e `cam-b` em `bruto/<nome>/`, monte a sequência de `angulos`: troque de ângulo a cada ~8 a 10 s, de preferência na mudança de ideia ou depois de um corte (a troca esconde o corte). Com uma câmera só, sugira punch-in (zoom seco de 10 a 15%) nos mesmos pontos.
+5. **Legendas.** As legendas bilíngues vêm dos blocos `legendas` da transcrição e entram no vídeo inteiro. Não liste cada bloco no plano; só registre `"legendas": "bilingue"` e qualquer trecho onde elas devam sumir (por exemplo, quando o letreiro do gancho já mostra o texto).
 
 ## Saída: trabalho/plano.json
 ```json
@@ -32,10 +36,12 @@ O objetivo é um plano claro que a pessoa aprova antes de qualquer edição. Est
   "resumo": "…",
   "status": "aguardando_aprovacao",
   "cortes": [{"id": "c1", "tipo": "pausa|repeticao|retomada|vicio", "inicio": 12.40, "fim": 14.10, "descricao": "…", "texto": "trecho cortado"}],
-  "elementos": [{"id": "e1", "tipo": "letreiro|grafico|lista|zoom", "inicio": 30.0, "fim": 34.5, "descricao": "…", "conteudo": "texto/dados exibidos"}]
+  "angulos": [{"inicio": 0.0, "fim": 9.5, "camera": "cam-a"}, {"inicio": 9.5, "fim": 18.0, "camera": "cam-b"}],
+  "legendas": "bilingue",
+  "elementos": [{"id": "e1", "tipo": "gancho|identificacao|letreiro|grafico|lista|zoom", "inicio": 30.0, "fim": 34.5, "descricao": "…", "conteudo": "texto/dados exibidos"}]
 }
 ```
 Os tempos são em segundos do vídeo **original**.
 
 ## Aprovação
-Depois de salvar, mostre o plano para a pessoa em tabelas simples (Cortes e Elementos, com tempos em mm:ss), mais o tempo total removido e a duração final estimada. Pergunte o que ela aprova, remove ou ajusta. Atualize o plano.json com as mudanças e só marque `"status": "aprovado"` quando ela confirmar. Nada é criado antes disso.
+Depois de salvar, mostre o plano para a pessoa em tabelas simples (Cortes, Ângulos e Elementos, com tempos em mm:ss), mais o tempo total removido e a duração final estimada. Pergunte o que ela aprova, remove ou ajusta. Atualize o plano.json com as mudanças e só marque `"status": "aprovado"` quando ela confirmar. Nada é criado antes disso.

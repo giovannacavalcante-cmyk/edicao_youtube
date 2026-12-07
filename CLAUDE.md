@@ -3,8 +3,8 @@
 Projeto de edição de vídeos do canal. Fale sempre em português, em linguagem simples.
 
 ## Fluxo de cada vídeo
-1. A pessoa anexa o vídeo bruto na conversa → salve em `bruto/`.
-2. Transcrição com a skill **transcricao** (Whisper turbo, local).
+1. A pessoa anexa os arquivos (câmeras já alinhadas no CapCut + áudio do microfone) → salve em `bruto/<nome>/` como `cam-a.mp4`, `cam-b.mp4`, `audio.wav`.
+2. Skill **transcricao**: confere a sincronia pelo som, transcreve (Whisper turbo) e gera legendas bilíngues pt/en.
 3. Plano com a skill **plano-de-edicao**. Nada é criado antes da aprovação do plano.
 4. Edição: cortes com FFmpeg e grafismos com HyperFrames, seguindo `estilo/ESTILO.md`. Renderize primeiro um preview em baixa resolução para aprovação e só depois a versão final em `final/`.
 5. Entrega (regra abaixo).
