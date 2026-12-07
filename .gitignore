@@ -1,0 +1,6 @@
+# Vídeos de trabalho são grandes: ficam só na sessão (guarde no Drive)
+bruto/*
+trabalho/*
+final/*
+!*/.gitkeep
+*.tmp
