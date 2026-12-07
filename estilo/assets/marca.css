@@ -1,0 +1,20 @@
+/* Identidade visual Precision Proof: importe nas composições HyperFrames */
+@font-face{font-family:"Roboto";font-weight:300;src:url("fontes/roboto/roboto-latin-300-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-weight:400;src:url("fontes/roboto/roboto-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-weight:400;font-style:italic;src:url("fontes/roboto/roboto-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-weight:500;src:url("fontes/roboto/roboto-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-weight:700;src:url("fontes/roboto/roboto-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-weight:700;font-style:italic;src:url("fontes/roboto/roboto-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Roboto";font-weight:900;src:url("fontes/roboto/roboto-latin-900-normal.woff2") format("woff2")}
+:root{
+  --pp-amarelo:#FFCD00;      /* principal – Pantone 116 C */
+  --pp-amarelo-80:#FFD54E;
+  --pp-laranja:#EA5B13;      /* Pantone 34-8 C */
+  --pp-laranja-80:#F07F3F;
+  --pp-branco:#FFFFFF;
+  --pp-preto-chumbo:#272726; /* fundo escuro padrão */
+  --pp-preto:#000000;
+  --pp-cinza:#575757;        /* CMYK 0 0 0 68 */
+  --pp-gelo:#EEF8FE;
+  --pp-fonte:"Roboto",sans-serif;
+}
